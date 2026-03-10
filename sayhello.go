@@ -2,5 +2,5 @@ package gomodules
 
 func SayHello(name string) string {
 
-	return "Hello world" + name
+	return "Hello world ganteng" + name
 }
