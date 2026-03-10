@@ -1,6 +1,6 @@
 package gomodules
 
-func SayHello(name string) string {
+func SayHello(name string, umur int) string {
 
-	return "Hello world ganteng" + name
+	return "Hello world ganteng" + name + umur
 }
